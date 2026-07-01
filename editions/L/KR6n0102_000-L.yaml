@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0102/l/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 性相通說（選錄序文）
+  edition:
+    short: l
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L153/L153n1635.xml
+    old_id: L153n1635
+hash: sha256:3acb49b0a7621d5e104a268229e18cd8cb344de53e205700dce7aa0fd78fdf74

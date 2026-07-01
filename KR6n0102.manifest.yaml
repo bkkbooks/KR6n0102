@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6n0102/v1
+canonical_location: https://kanripo.org/bkk/KR6n0102/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 性相通說（選錄序文）
+  identifiers:
+    alt_id:
+    - L153n1635
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L153/L153n1635.xml
+    old_id: L153n1635
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0102_000.yaml, hash: 'sha256:3acb49b0a7621d5e104a268229e18cd8cb344de53e205700dce7aa0fd78fdf74'}
+  - {seq: 1, filename: KR6n0102_001.yaml, hash: 'sha256:aec9551230518bd51aa9e808f2fdb91b98b55f7fb2f4b18e6510bc2395fd1096'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0102_001.markers.yaml, hash: 'sha256:73fbc012838984a5fb1ee72fc7e0881ec81c6558cfdfe5742fbb9649bf369f3c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0102_L_001-juan-start
+    span:
+    - body
+    - 0
+    - 507
+  label: 序　　　　　　　　　　　　　　素六
+  type: juan
+  level: 1
+hash: sha256:e33ae1b1f2bdfd044e7da9e168fe98345711d9d40916701026f912fabe65f48c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: L
