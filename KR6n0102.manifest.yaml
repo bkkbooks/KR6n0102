@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0102/v1
 canonical_location: https://kanripo.org/bkk/KR6n0102/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 性相通說（選錄序文）
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6n0102_000.yaml, hash: 'sha256:3acb49b0a7621d5e104a268229e18cd8cb344de53e205700dce7aa0fd78fdf74'}
-  - {seq: 1, filename: KR6n0102_001.yaml, hash: 'sha256:67ee1e3e6b2a04684c8acfda23bc889c7835fc36f0a9f209af22f0a11ffc3a19'}
+  - {seq: 1, filename: KR6n0102_001.yaml, hash: 'sha256:2db06cf955a9ed01b87c11d90c9f40bdf8d4ab8ec231818f2d650d93e6095a05'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0102_000.markers.yaml, hash: 'sha256:74837e7b3e929d1d2c5ab7ebb4253e4da942c2bbcfc8b01a310b3ca96fd37406'}
-  - {seq: 1, role: markers, filename: assets/KR6n0102_001.markers.yaml, hash: 'sha256:699f1c93581023244a0c53a107be8387b252e0abde3320efb93eff9f72e19174'}
+  - {seq: 1, role: markers, filename: assets/KR6n0102_001.markers.yaml, hash: 'sha256:9db0d250f3565c67c9f04afcf8b90ddb8652f9eff5de4b462418974233e8a621'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 序　　　　　　　　　　　　　　素六
   type: juan
   level: 1
-hash: sha256:e50fcdd92a78385199f882e1f3ccc3807d316534dec70fd546542934f4586727
+hash: sha256:ecaa922ca3fdd5bcf6ffbd832dc4c225eebe6299e482b1a4e2616cfbcc89f52d
 editions:
 - short: L
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
